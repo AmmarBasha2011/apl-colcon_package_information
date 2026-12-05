@@ -1,0 +1,20 @@
+{
+  "name": "colcon_package_information",
+  "package": "colcon-package-information",
+  "version": "1.0.0",
+  "title": "مكتبة colcon_package_information — مكتبة colcon_package_information للغة APL للغة APL",
+  "description": "مكتبة colcon_package_information للغة APL. كلمات عربية للغة APL تلف حزمة colcon_package_information.",
+  "entry": "colcon_package_information_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colcon-package-information"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colcon_package_information"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colcon_package_information"
+}
